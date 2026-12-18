@@ -7,92 +7,63 @@
 <title>ANTI TONG SETAN</title>
 
 <style>
-* {
-  box-sizing: border-box;
+*{box-sizing:border-box}
+body{
+  margin:0;min-height:100vh;padding:25px 15px;
+  display:flex;justify-content:center;align-items:center;
+  background:radial-gradient(circle,#39302a,#111,#050505);
+  color:white;font-family:Arial,sans-serif;text-align:center
 }
-
-body {
-  margin: 0;
-  min-height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  background: radial-gradient(circle, #39302a, #111, #050505);
-  color: white;
-  font-family: Arial, sans-serif;
-  text-align: center;
-  padding: 20px;
+.container{width:100%;max-width:500px}
+.toren{
+  width:85%;max-width:340px;
+  filter:drop-shadow(0 15px 25px #0009);
+  animation:goyang 3s infinite ease-in-out
 }
-
-.container {
-  width: 100%;
-  max-width: 500px;
+h1{
+  font-size:clamp(32px,8vw,48px);font-weight:1000;
+  margin:20px 0 10px;color:#ff7914;
+  text-shadow:2px 3px 0 #873400
 }
-
-.toren {
-  width: 85%;
-  max-width: 340px;
-  filter: drop-shadow(0 15px 25px #0009);
-  animation: goyang 3s infinite ease-in-out;
+p{color:#ddd}
+.join{
+  display:inline-block;background:linear-gradient(#ff941f,#ed4b00);
+  color:white;text-decoration:none;font-weight:bold;
+  font-size:20px;padding:17px 42px;border-radius:50px;
+  border:2px solid #ffbd70;box-shadow:0 7px 0 #983500
 }
-
-h1 {
-  font-size: clamp(32px, 8vw, 48px);
-  font-weight: 1000;
-  margin: 20px 0 10px;
-  color: #ff7914;
-  text-shadow: 2px 3px 0 #873400;
+.section-title{
+  margin:48px 0 18px;font-size:25px;
+  font-weight:900;color:#ff841b
 }
-
-p {
-  color: #ddd;
-  margin-bottom: 30px;
+.room{
+  background:linear-gradient(145deg,#292522,#151515);
+  border:1px solid #59402c;border-radius:18px;
+  padding:20px;margin:15px 0;
+  box-shadow:0 8px 20px #0006
 }
-
-.join {
-  display: inline-block;
-  background: linear-gradient(#ff941f, #ed4b00);
-  color: white;
-  text-decoration: none;
-  font-weight: bold;
-  font-size: 20px;
-  padding: 17px 42px;
-  border-radius: 50px;
-  border: 2px solid #ffbd70;
-  box-shadow: 0 7px 0 #983500;
-  transition: .2s;
+.room h3{margin:0 0 8px;font-size:20px}
+.room p{font-size:14px;color:#aaa;margin:0 0 18px}
+.room a{
+  display:block;padding:13px;border-radius:30px;
+  background:#ff7412;color:white;text-decoration:none;
+  font-weight:bold;font-size:16px
 }
-
-.join:hover {
-  transform: translateY(-4px);
-}
-
-.join:active {
-  transform: translateY(5px);
-  box-shadow: 0 2px 0 #983500;
-}
-
-footer {
-  margin-top: 40px;
-  color: #777;
-  font-size: 12px;
-}
-
-@keyframes goyang {
-  0%, 100% { transform: translateY(0) rotate(-2deg); }
-  50% { transform: translateY(-12px) rotate(2deg); }
+.room a:hover{background:#ff941f}
+footer{margin-top:35px;color:#777;font-size:12px}
+@keyframes goyang{
+  0%,100%{transform:translateY(0) rotate(-2deg)}
+  50%{transform:translateY(-12px) rotate(2deg)}
 }
 </style>
 </head>
 
 <body>
-
 <div class="container">
 
 <!-- MASKOT TOREN -->
 <svg class="toren" viewBox="0 0 400 450"
 xmlns="http://www.w3.org/2000/svg">
-
 <defs>
 <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
 <stop stop-color="#ffb13b"/>
@@ -101,18 +72,14 @@ xmlns="http://www.w3.org/2000/svg">
 </linearGradient>
 </defs>
 
-<!-- TUTUP TOREN -->
 <rect x="125" y="35" width="150" height="65"
 rx="20" fill="#222" stroke="#080808" stroke-width="7"/>
-
 <path d="M140 38 Q200 10 260 38"
 fill="#444" stroke="#111" stroke-width="5"/>
 
-<!-- BADAN TOREN -->
 <rect x="65" y="85" width="270" height="320"
 rx="42" fill="url(#orange)" stroke="#a83a00" stroke-width="6"/>
 
-<!-- GARIS BADAN -->
 <path d="M68 155 Q200 175 332 155
 M68 245 Q200 265 332 245
 M68 335 Q200 355 332 335"
@@ -123,68 +90,72 @@ M68 240 Q200 255 332 240
 M68 330 Q200 345 332 330"
 fill="none" stroke="#ffb45b" stroke-width="4"/>
 
-<!-- ALIS -->
-<path d="M115 185 Q145 160 175 185"
-fill="none" stroke="#222" stroke-width="11"
-stroke-linecap="round"/>
+<path d="M115 185 Q145 160 175 185
+M225 185 Q255 160 285 185"
+fill="none" stroke="#222" stroke-width="11" stroke-linecap="round"/>
 
-<path d="M225 185 Q255 160 285 185"
-fill="none" stroke="#222" stroke-width="11"
-stroke-linecap="round"/>
-
-<!-- MATA -->
 <ellipse cx="145" cy="220" rx="29" ry="36" fill="white"/>
 <ellipse cx="255" cy="220" rx="29" ry="36" fill="white"/>
-
 <circle cx="153" cy="227" r="14" fill="#171717"/>
 <circle cx="263" cy="227" r="14" fill="#171717"/>
-
 <circle cx="158" cy="220" r="5" fill="white"/>
 <circle cx="268" cy="220" r="5" fill="white"/>
 
-<!-- MULUT BINGUNG -->
 <path d="M170 290 Q200 265 230 290"
-fill="none" stroke="#401900"
-stroke-width="10" stroke-linecap="round"/>
+fill="none" stroke="#401900" stroke-width="10"
+stroke-linecap="round"/>
 
-<!-- TANGAN KIRI -->
-<path d="M70 290 Q15 275 25 330
-Q35 370 100 345"
-fill="none" stroke="#222"
-stroke-width="20" stroke-linecap="round"/>
+<path d="M70 290 Q15 275 25 330 Q35 370 100 345"
+fill="none" stroke="#222" stroke-width="20"
+stroke-linecap="round"/>
 
-<!-- TANGAN KANAN -->
 <path d="M330 185 Q385 155 365 100"
-fill="none" stroke="#222"
-stroke-width="20" stroke-linecap="round"/>
+fill="none" stroke="#222" stroke-width="20"
+stroke-linecap="round"/>
 
 <path d="M365 100 L345 85 M365 100 L385 85"
-fill="none" stroke="#222"
-stroke-width="16" stroke-linecap="round"/>
+fill="none" stroke="#222" stroke-width="16"
+stroke-linecap="round"/>
 
-<!-- TANGAN BERPIKIR -->
 <path d="M105 340 Q130 295 170 315
 L195 325 Q205 335 190 345
 L160 340 Q140 370 115 355"
 fill="#222" stroke="#111" stroke-width="5"/>
-
 </svg>
 
 <h1>ANTI TONG SETAN</h1>
-
 <p>Gabung bersama kami di grup komunitas!</p>
 
 <a class="join"
 href="https://chat.whatsapp.com/KNkkOcJX1QL7tvjm6DxIPh?s=cl&p=a&iam=2"
-target="_blank">
-☘ JOIN GRUP
+target="_blank" rel="noopener">
+☘ JOIN GRUP WHATSAPP
 </a>
 
-<footer>
-© 2026 ANTI TONG SETAN
-</footer>
+<!-- LITMATCH ROOMS -->
+<h2 class="section-title">🎙 IKUTI ROOM LITMATCH</h2>
 
+<div class="room">
+  <h3>ROOM 1</h3>
+  <p>STAF ADMIN</p>
+  <a href="https://litmatchapp.com/share?partyid=62ae25c92f045a1c4580da5f&avatar=user_avatar_995de4dc-fadb-11f1-9e15-525400ff52db&gender=boy&frameid=&partyname=Sunda&online=7&type=Ngobrol%20Santai&partylitid=3149710272&inviter=user_avatar_eb658c1c-f3ec-11f1-9885-525400c23f15&source=copyLink&locale=ID"
+  target="_blank" rel="noopener">
+  MASUK ROOM 1
+  </a>
 </div>
 
+<div class="room">
+  <h3>ROOM 2</h3>
+  <p>KETUA GUILD</p>
+  <a href="https://litmatchapp.com/share?partyid=62b2c75895fc5556925fcf78&avatar=user_avatar_8d4a698e-faec-11f1-a22f-525400236ba4&gender=boy&frameid=frame_file_024f0a04-3923-48c9-abd4-3642d3c3e672_webp_q85.webp&partyname=sunda&online=1&type=Ngobrol%20Santai&partylitid=3270479204&inviter=user_avatar_eb658c1c-f3ec-11f1-9885-525400c23f15&source=copyLink&locale=ID"
+  target="_blank" rel="noopener">
+  MASUK ROOM 2
+  </a>
+</div>
+
+<footer>© 2026 ANTI TONG SETAN</footer>
+
+</div>
 </body>
-</html>
+  </html>
+  
