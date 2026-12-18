@@ -1,179 +1,125 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#101010">
-  <title>ANTI TONG SETAN</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101010">
+<title>ANTI TONG SETAN</title>
 
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: Arial, sans-serif;
-      background: #101010;
-      color: white;
-      min-height: 100vh;
-      padding: 25px 15px;
-      text-align: center;
-    }
-
-    .container {
-      width: 100%;
-      max-width: 480px;
-      margin: auto;
-    }
-
-    .mascot {
-      width: 160px;
-      height: 160px;
-      margin: 15px auto 20px;
-      display: block;
-    }
-
-    h1 {
-      color: #ff8500;
-      font-size: 34px;
-      font-weight: 900;
-      margin-bottom: 10px;
-      text-shadow: 0 0 15px #ff650055;
-    }
-
-    .subtitle {
-      color: #aaa;
-      font-size: 14px;
-      margin-bottom: 28px;
-    }
-
-    .section-title {
-      font-size: 19px;
-      color: #ff8500;
-      margin: 25px 0 15px;
-      font-weight: bold;
-    }
-
-    .card {
-      background: #1c1c1c;
-      border: 1px solid #383838;
-      border-radius: 15px;
-      padding: 20px;
-      margin-bottom: 15px;
-    }
-
-    .card h2 {
-      font-size: 18px;
-      margin-bottom: 8px;
-    }
-
-    .card p {
-      font-size: 13px;
-      color: #aaa;
-      margin-bottom: 17px;
-    }
-
-    .btn {
-      display: block;
-      width: 100%;
-      padding: 15px;
-      border-radius: 10px;
-      text-decoration: none;
-      color: white;
-      font-weight: bold;
-      font-size: 15px;
-      transition: 0.2s;
-    }
-
-    .btn:active {
-      transform: scale(0.97);
-    }
-
-    .whatsapp {
-      background: #19b85a;
-    }
-
-    .room {
-      background: #ff8500;
-      color: #111;
-    }
-
-    footer {
-      color: #666;
-      font-size: 12px;
-      margin-top: 35px;
-      padding-bottom: 15px;
-    }
-  </style>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  background:radial-gradient(ellipse at center,#24201c 0%,#101010 65%);
+  color:white;font-family:Arial,sans-serif;
+  text-align:center;min-height:100vh;padding:35px 18px;
+}
+.container{max-width:480px;margin:auto}
+.mascot{width:100%;max-width:340px;margin:35px auto 25px;display:block}
+h1{
+  color:#ff7414;font-size:clamp(28px,8vw,42px);
+  font-weight:900;text-shadow:2px 4px 0 #7d3100;
+  margin-bottom:22px;
+}
+.subtitle{font-size:17px;color:#ddd;margin-bottom:40px}
+.btn{
+  display:block;text-decoration:none;font-weight:bold;
+  border-radius:60px;padding:19px 15px;margin:18px auto;
+  width:90%;font-size:19px;transition:.2s;
+}
+.btn:active{transform:scale(.96)}
+.join{
+  background:linear-gradient(#ff9c27,#f04c00);
+  color:white;border:3px solid #ffb34f;
+  box-shadow:0 7px 0 #8a3900,0 10px 22px #0008;
+  font-size:23px;
+}
+.section-title{
+  color:#ff8120;font-size:25px;font-weight:900;
+  margin:55px 0 22px;
+}
+.room{
+  background:linear-gradient(145deg,#292929,#171717);
+  border:1px solid #70401e;border-radius:20px;
+  padding:23px 17px;margin:18px 0;
+  box-shadow:0 8px 20px #0006;
+}
+.room h2{font-size:22px;color:#ff8a25;margin-bottom:8px}
+.room p{color:#bbb;font-size:14px;margin-bottom:17px}
+.room-btn{
+  background:linear-gradient(#ff9c27,#f04c00);
+  color:white;border:2px solid #ffb34f;
+  box-shadow:0 5px 0 #853900;
+}
+footer{color:#777;font-size:13px;margin:55px 0 20px}
+</style>
 </head>
 
 <body>
-  <main class="container">
+<main class="container">
 
-    <!-- MASKOT TOREN ORANYE -->
-    <svg class="mascot" viewBox="0 0 200 200"
-         xmlns="http://www.w3.org/2000/svg"
-         role="img" aria-label="Maskot toren oranye">
-      <ellipse cx="100" cy="178" rx="65" ry="10"
-               fill="#000" opacity=".4"/>
-      <path d="M42 53 Q100 25 158 53 L158 145
-               Q100 175 42 145 Z"
-            fill="#ff8500" stroke="#ffb347" stroke-width="5"/>
-      <ellipse cx="100" cy="53" rx="58" ry="19"
-               fill="#ffad32" stroke="#ffb347" stroke-width="5"/>
-      <path d="M42 145 Q100 174 158 145"
-            fill="none" stroke="#bd5300" stroke-width="5"/>
-      <rect x="72" y="28" width="56" height="13"
-            rx="5" fill="#ff8500" stroke="#bd5300" stroke-width="3"/>
-      <circle cx="80" cy="88" r="9" fill="white"/>
-      <circle cx="120" cy="88" r="9" fill="white"/>
-      <circle cx="82" cy="89" r="4" fill="#171717"/>
-      <circle cx="122" cy="89" r="4" fill="#171717"/>
-      <path d="M82 112 Q100 130 120 112"
-            fill="none" stroke="#542300" stroke-width="5"
-            stroke-linecap="round"/>
-      <path d="M27 83 L42 88 M158 88 L173 83"
-            stroke="#ffb347" stroke-width="7"
-            stroke-linecap="round"/>
-    </svg>
+<!-- MASKOT TOREN -->
+<svg class="mascot" viewBox="0 0 400 430"
+xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="tank" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#ff9d18"/>
+  <stop offset="1" stop-color="#e64b00"/>
+ </linearGradient>
+</defs>
+<ellipse cx="200" cy="398" rx="135" ry="15" fill="#000" opacity=".5"/>
+<rect x="125" y="28" width="150" height="65" rx="25"
+fill="#292929" stroke="#080808" stroke-width="9"/>
+<rect x="45" y="90" width="310" height="285" rx="58"
+fill="url(#tank)" stroke="#a83c00" stroke-width="9"/>
+<path d="M49 155 Q200 180 351 155 M49 270 Q200 295 351 270"
+fill="none" stroke="#ffb44e" stroke-width="8"/>
+<path d="M105 190 Q145 145 180 185 M220 185 Q260 145 300 190"
+fill="none" stroke="#242424" stroke-width="13" stroke-linecap="round"/>
+<ellipse cx="135" cy="225" rx="31" ry="40" fill="white"/>
+<ellipse cx="265" cy="225" rx="31" ry="40" fill="white"/>
+<circle cx="145" cy="228" r="16" fill="#171717"/>
+<circle cx="275" cy="228" r="16" fill="#171717"/>
+<path d="M165 305 Q200 275 235 305"
+fill="none" stroke="#24130b" stroke-width="12" stroke-linecap="round"/>
+<path d="M45 275 Q-10 260 10 330 Q35 365 100 335"
+fill="none" stroke="#252525" stroke-width="20" stroke-linecap="round"/>
+<path d="M355 185 Q410 140 365 100"
+fill="none" stroke="#252525" stroke-width="20" stroke-linecap="round"/>
+</svg>
 
-    <h1>ANTI TONG SETAN</h1>
-    <p class="subtitle">SELAMAT DATANG DI ROOM KAMI</p>
+<h1>ANTI TONG SETAN</h1>
+<p class="subtitle">Gabung bersama kami di grup komunitas!</p>
 
-    <a class="btn whatsapp"
-       href="https://chat.whatsapp.com/KNkkOcJX1QL7tvjm6DxIPh?s=cl&p=a&iam=2"
-       target="_blank" rel="noopener noreferrer">
-      JOIN GRUP WHATSAPP
-    </a>
+<a class="btn join"
+href="https://chat.whatsapp.com/KNkkOcJX1QL7tvjm6DxIPh?s=cl&p=a&iam=2"
+target="_blank" rel="noopener noreferrer">
+☘ JOIN GRUP
+</a>
 
-    <h2 class="section-title">IKUTI ROOM LITMATCH</h2>
+<h2 class="section-title">IKUTI ROOM LITMATCH</h2>
 
-    <section class="card">
-      <h2>ROOM 1</h2>
-      <p>STAF ADMIN</p>
-      <a class="btn room"
-         href="https://litmatchapp.com/share?partyid=62ae25c92f045a1c4580da5f&avatar=user_avatar_995de4dc-fadb-11f1-9e15-525400ff52db&gender=boy&frameid=&partyname=Sunda&online=7&type=Ngobrol%20Santai&partylitid=3149710272&inviter=user_avatar_eb658c1c-f3ec-11f1-9885-525400c23f15&source=copyLink&locale=ID"
-         target="_blank" rel="noopener noreferrer">
-        MASUK ROOM 1
-      </a>
-    </section>
+<div class="room">
+<h2>ROOM 1</h2>
+<p>STAF ADMIN</p>
+<a class="btn room-btn"
+href="https://litmatchapp.com/share?partyid=62ae25c92f045a1c4580da5f&avatar=user_avatar_995de4dc-fadb-11f1-9e15-525400ff52db&gender=boy&frameid=&partyname=Sunda&online=7&type=Ngobrol%20Santai&partylitid=3149710272&inviter=user_avatar_eb658c1c-f3ec-11f1-9885-525400c23f15&source=copyLink&locale=ID"
+target="_blank" rel="noopener noreferrer">
+MASUK ROOM 1
+</a>
+</div>
 
-    <section class="card">
-      <h2>ROOM 2</h2>
-      <p>KETUA GUILD</p>
-      <a class="btn room"
-         href="https://litmatchapp.com/share?partyid=62b2c75895fc5556925fcf78&avatar=user_avatar_8d4a698e-faec-11f1-a22f-525400236ba4&gender=boy&frameid=frame_file_024f0a04-3923-48c9-abd4-3642d3c3e672_webp_q85.webp&partyname=sunda&online=1&type=Ngobrol%20Santai&partylitid=3270479204&inviter=user_avatar_eb658c1c-f3ec-11f1-9885-525400c23f15&source=copyLink&locale=ID"
-         target="_blank" rel="noopener noreferrer">
-        MASUK ROOM 2
-      </a>
-    </section>
+<div class="room">
+<h2>ROOM 2</h2>
+<p>KETUA GUILD</p>
+<a class="btn room-btn"
+href="https://litmatchapp.com/share?partyid=62b2c75895fc5556925fcf78&avatar=user_avatar_8d4a698e-faec-11f1-a22f-525400236ba4&gender=boy&frameid=frame_file_024f0a04-3923-48c9-abd4-3642d3c3e672_webp_q85.webp&partyname=sunda&online=1&type=Ngobrol%20Santai&partylitid=3270479204&inviter=user_avatar_eb658c1c-f3ec-11f1-9885-525400c23f15&source=copyLink&locale=ID"
+target="_blank" rel="noopener noreferrer">
+MASUK ROOM 2
+</a>
+</div>
 
-    <footer>
-      © 2026 ANTI TONG SETAN
-    </footer>
-
-  </main>
+<footer>© 2026 ANTI TONG SETAN</footer>
+</main>
 </body>
 </html>
