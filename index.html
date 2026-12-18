@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ANTI TONG SETAN</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle, #39302a, #111, #050505);
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 500px;
+}
+
+.toren {
+  width: 85%;
+  max-width: 340px;
+  filter: drop-shadow(0 15px 25px #0009);
+  animation: goyang 3s infinite ease-in-out;
+}
+
+h1 {
+  font-size: clamp(32px, 8vw, 48px);
+  font-weight: 1000;
+  margin: 20px 0 10px;
+  color: #ff7914;
+  text-shadow: 2px 3px 0 #873400;
+}
+
+p {
+  color: #ddd;
+  margin-bottom: 30px;
+}
+
+.join {
+  display: inline-block;
+  background: linear-gradient(#ff941f, #ed4b00);
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 20px;
+  padding: 17px 42px;
+  border-radius: 50px;
+  border: 2px solid #ffbd70;
+  box-shadow: 0 7px 0 #983500;
+  transition: .2s;
+}
+
+.join:hover {
+  transform: translateY(-4px);
+}
+
+.join:active {
+  transform: translateY(5px);
+  box-shadow: 0 2px 0 #983500;
+}
+
+footer {
+  margin-top: 40px;
+  color: #777;
+  font-size: 12px;
+}
+
+@keyframes goyang {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  50% { transform: translateY(-12px) rotate(2deg); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- MASKOT TOREN -->
+<svg class="toren" viewBox="0 0 400 450"
+xmlns="http://www.w3.org/2000/svg">
+
+<defs>
+<linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+<stop stop-color="#ffb13b"/>
+<stop offset=".5" stop-color="#ff7100"/>
+<stop offset="1" stop-color="#c83c00"/>
+</linearGradient>
+</defs>
+
+<!-- TUTUP TOREN -->
+<rect x="125" y="35" width="150" height="65"
+rx="20" fill="#222" stroke="#080808" stroke-width="7"/>
+
+<path d="M140 38 Q200 10 260 38"
+fill="#444" stroke="#111" stroke-width="5"/>
+
+<!-- BADAN TOREN -->
+<rect x="65" y="85" width="270" height="320"
+rx="42" fill="url(#orange)" stroke="#a83a00" stroke-width="6"/>
+
+<!-- GARIS BADAN -->
+<path d="M68 155 Q200 175 332 155
+M68 245 Q200 265 332 245
+M68 335 Q200 355 332 335"
+fill="none" stroke="#b84000" stroke-width="8"/>
+
+<path d="M68 150 Q200 165 332 150
+M68 240 Q200 255 332 240
+M68 330 Q200 345 332 330"
+fill="none" stroke="#ffb45b" stroke-width="4"/>
+
+<!-- ALIS -->
+<path d="M115 185 Q145 160 175 185"
+fill="none" stroke="#222" stroke-width="11"
+stroke-linecap="round"/>
+
+<path d="M225 185 Q255 160 285 185"
+fill="none" stroke="#222" stroke-width="11"
+stroke-linecap="round"/>
+
+<!-- MATA -->
+<ellipse cx="145" cy="220" rx="29" ry="36" fill="white"/>
+<ellipse cx="255" cy="220" rx="29" ry="36" fill="white"/>
+
+<circle cx="153" cy="227" r="14" fill="#171717"/>
+<circle cx="263" cy="227" r="14" fill="#171717"/>
+
+<circle cx="158" cy="220" r="5" fill="white"/>
+<circle cx="268" cy="220" r="5" fill="white"/>
+
+<!-- MULUT BINGUNG -->
+<path d="M170 290 Q200 265 230 290"
+fill="none" stroke="#401900"
+stroke-width="10" stroke-linecap="round"/>
+
+<!-- TANGAN KIRI -->
+<path d="M70 290 Q15 275 25 330
+Q35 370 100 345"
+fill="none" stroke="#222"
+stroke-width="20" stroke-linecap="round"/>
+
+<!-- TANGAN KANAN -->
+<path d="M330 185 Q385 155 365 100"
+fill="none" stroke="#222"
+stroke-width="20" stroke-linecap="round"/>
+
+<path d="M365 100 L345 85 M365 100 L385 85"
+fill="none" stroke="#222"
+stroke-width="16" stroke-linecap="round"/>
+
+<!-- TANGAN BERPIKIR -->
+<path d="M105 340 Q130 295 170 315
+L195 325 Q205 335 190 345
+L160 340 Q140 370 115 355"
+fill="#222" stroke="#111" stroke-width="5"/>
+
+</svg>
+
+<h1>ANTI TONG SETAN</h1>
+
+<p>Gabung bersama kami di grup komunitas!</p>
+
+<a class="join"
+href="https://chat.whatsapp.com/KNkkOcJX1QL7tvjm6DxIPh?s=cl&p=a&iam=2"
+target="_blank">
+☘ JOIN GRUP
+</a>
+
+<footer>
+© 2026 ANTI TONG SETAN
+</footer>
+
+</div>
+
+</body>
+</html>
